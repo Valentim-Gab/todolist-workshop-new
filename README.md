@@ -23,7 +23,7 @@ O workshop original mostrava como construir uma aplicação com Vue 3 e Quasar. 
 
 Cada usuário vê e gerencia apenas as próprias tarefas.
 
-**Demonstração:** [todolist.valentim.tech](https://todolist.valentim.tech) (login `convidado`, senha `convidadosenha`).
+**Demonstração:** [todolist.valentim.software](https://todolist.valentim.software) (login `convidado`, senha `convidadosenha`).
 
 ## Funcionalidades
 

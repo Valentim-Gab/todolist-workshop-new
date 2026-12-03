@@ -23,7 +23,7 @@ The original workshop showed how to build an app with Vue 3 and Quasar. This ver
 
 Each user only sees and manages their own tasks.
 
-**Demo:** [todolist.valentim.tech](https://todolist.valentim.tech) (login `convidado`, password `convidadosenha`).
+**Demo:** [todolist.valentim.software](https://todolist.valentim.software) (login `convidado`, password `convidadosenha`).
 
 ## Features
 
