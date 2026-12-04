@@ -4,7 +4,7 @@
 
 Português | [English](README.en.md)
 
-Lista de tarefas fullstack criada a partir do workshop de **Vue.js 3 e Quasar Framework** que eu ministrei. O projeto foi totalmente reescrito por questões legais e ganhou uma API própria em NestJS, autenticação com JWT e deploy com Docker.
+Lista de tarefas Full Stack criada a partir do workshop de **Vue.js 3 e Quasar Framework** que eu ministrei. O projeto foi totalmente reescrito por questões legais e ganhou uma API própria em NestJS, autenticação com JWT e deploy com Docker.
 
 ![Vue](https://img.shields.io/badge/Vue_3-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
 ![Quasar](https://img.shields.io/badge/Quasar-1976D2?style=for-the-badge&logo=quasar&logoColor=white)
@@ -152,7 +152,7 @@ npm run dev
 
 ## Autor
 
-**Gabriel Valentim Xavier de Arruda**, desenvolvedor Fullstack, especialista em Frontend.
+**Gabriel Valentim Xavier de Arruda**, desenvolvedor de software Full Stack e Tech Lead, com foco em Frontend.
 
 [![Portfólio](https://img.shields.io/badge/Portfólio-valentim.software-8B6CF0?style=flat-square)](https://valentim.software)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-valentim--gab-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/valentim-gab)

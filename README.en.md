@@ -4,7 +4,7 @@
 
 [Português](README.md) | English
 
-A fullstack to-do list built from the **Vue.js 3 and Quasar Framework** workshop I taught. The project was fully rewritten for legal reasons and gained its own NestJS API, JWT authentication and Docker deployment.
+A Full Stack to-do list built from the **Vue.js 3 and Quasar Framework** workshop I taught. The project was fully rewritten for legal reasons and gained its own NestJS API, JWT authentication and Docker deployment.
 
 ![Vue](https://img.shields.io/badge/Vue_3-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
 ![Quasar](https://img.shields.io/badge/Quasar-1976D2?style=for-the-badge&logo=quasar&logoColor=white)
@@ -152,7 +152,7 @@ npm run dev
 
 ## Author
 
-**Gabriel Valentim Xavier de Arruda**, Fullstack developer specialized in Frontend.
+**Gabriel Valentim Xavier de Arruda**, Full Stack software developer and Tech Lead, focused on Frontend.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-valentim.software-8B6CF0?style=flat-square)](https://valentim.software)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-valentim--gab-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/valentim-gab)
